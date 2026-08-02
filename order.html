@@ -1,52 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
 </body>
+
 </html>
+<div class="content">
 
-<body bgcolor="#f9f9f9">
-    <font face="Arial">
- 
-        <table width="100%" bgcolor="#2d5016" cellpadding="20">
-            <tr>
-                <td align="center">
-                    <font color="white" size="6"><b>🌸 Petalia</b></font>
-                    <br>
-                    <font color="white" size="3">Fresh Flowers for Every Moment</font>
-                </td>
-            </tr>
-        </table>
- 
- 
-        <table width="100%" bgcolor="#4a7c2c" cellpadding="10">
-            <tr>
-                <td align="center">
-                    <font color="white" size="3">
-                        <b><a href="home.html" style="color:white; text-decoration:none;">Home</a></b> &nbsp; | &nbsp;
-                        <b><a href="products.html" style="color:white; text-decoration:none;">Products</a></b> &nbsp; | &nbsp;
-                        <b><a href="order.html" style="color:white; text-decoration:none;">Order</a></b> &nbsp; | &nbsp;
-                        <b><a href="contact.html" style="color:white; text-decoration:none;">Contact</a></b> &nbsp; | &nbsp;
-                        <b><a href="aboutus.html" style="color:white; text-decoration:none;">About Us</a></b> 
-                    </font>
-                </td>
-            </tr>
-        </table>
+    <body bgcolor="#f9f9f9">
+        <font face="Arial">
 
-<table width="100%" bgcolor="white" cellpadding="20" border="0">
+            <table width="100%" bgcolor="#2d5016" cellpadding="20">
+                <tr>
+                    <td align="center">
+                        <font color="white" size="6"><b>🌸 Petalia</b></font>
+                        <br>
+                        <font color="white" size="3">Fresh Flowers for Every Moment</font>
+                    </td>
+                </tr>
+            </table>
+
+
+            <table width="100%" bgcolor="#4a7c2c" cellpadding="10">
+                <tr>
+                    <td align="center">
+                        <font color="white" size="3">
+                            <b><a href="home.html" style="color:white; text-decoration:none;">Home</a></b> &nbsp; |
+                            &nbsp;
+                            <b><a href="products.html" style="color:white; text-decoration:none;">Products</a></b>
+                            &nbsp; | &nbsp;
+                            <b><a href="order.html" style="color:white; text-decoration:none;">Order</a></b> &nbsp; |
+                            &nbsp;
+                            <b><a href="contact.html" style="color:white; text-decoration:none;">Contact</a></b> &nbsp;
+                            | &nbsp;
+                            <b><a href="aboutus.html" style="color:white; text-decoration:none;">About Us</a></b>
+                        </font>
+                    </td>
+                </tr>
+            </table>
+
+            <div class="bothformscontainer">
+
+                <div class="order-form">
+                    <table width="100%" bgcolor="white" cellpadding="20" border="0">
                         <tr>
                             <td>
                                 <h2>
-                                    <font color="#2d5016">Order / Enquiries</font>
+                                    <font color="#2d5016">Order</font>
                                 </h2>
-                                <p>Fill out the form below to place an order or make an enquiry:</p>
- 
-                                <form method="post">
+                                <p>Fill out the form below to place an order:</p>
+
+                                <form method="get">
                                     <table width="100%" border="0" cellpadding="5">
                                         <tr>
                                             <td><b>Full Name *</b></td>
@@ -91,17 +103,6 @@
                                             <td><textarea name="message" rows="3" cols="40"></textarea></td>
                                         </tr>
                                         <tr>
-                                            <td><b>Enquiry Type</b></td>
-                                            <td>
-                                                <select name="type">
-                                                    <option>Place an Order</option>
-                                                    <option>General Enquiry</option>
-                                                    <option>Custom Arrangement</option>
-                                                    <option>Feedback</option>
-                                                </select>
-                                            </td>
-                                        </tr>
-                                        <tr>
                                             <td colspan="2">
                                                 <input type="checkbox" name="subscribe">
                                                 Subscribe to newsletter
@@ -118,19 +119,81 @@
                             </td>
                         </tr>
                     </table>
- 
-                    <br><br>
-   <table width="100%" bgcolor="#2d5016" cellpadding="15">
-            <tr>
-                <td align="center">
-                    <font color="white">
-                        &copy; 2024 Petalia. All rights reserved.<br>
-                        Fresh Flowers for Every Moment | Singapore
-                    </font>
-                </td>
-            </tr>
-        </table>
-    </font>
+
+                </div>
+
+                <div class="enquiry-form">
+
+                    <table width="100%" bgcolor="white" cellpadding="20" border="0">
+                        <tr>
+                            <td>
+                                <h2>
+                                    <font color="#2d5016">Enquiries</font>
+                                </h2>
+                                <p>Fill out the form below to make an enquiry:</p>
+
+                                <form method="get">
+                                    <table width="100%" border="0" cellpadding="5">
+                                        <tr>
+                                            <td><b>Full Name *</b></td>
+                                            <td><input type="text" name="name" size="40" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>Email *</b></td>
+                                            <td><input type="email" name="email" size="40" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>Phone Number *</b></td>
+                                            <td><input type="text" name="phone" size="40" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>Order Number *</b></td>
+                                            <td><input type="text" name="ordernum" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>Enquiry Type</b></td>
+                                            <td>
+                                                <select name="product">
+                                                    <option>General Enquiry</option>
+                                                    <option>Order Cancellation</option>
+                                                    <option>Refund</option>
+                                                    <option>Complaint</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>Enquiry Details *</b></td>
+                                            <td><textarea name="address" rows="3" cols="40" required></textarea></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2" align="center">
+                                                <br>
+                                                <input type="submit" value="Submit">
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </form>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+
+            <br><br>
+</div>
+<table width="100%" bgcolor="#2d5016" cellpadding="15">
+    <tr>
+        <td align="center">
+            <font color="white">
+                &copy; 2024 Petalia. All rights reserved.<br>
+                Fresh Flowers for Every Moment | Singapore
+            </font>
+        </td>
+    </tr>
+</table>
+</font>
 </body>
- 
+
 </html>
