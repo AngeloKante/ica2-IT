@@ -78,3 +78,45 @@ html, body {
     height: 100%;
     background: #f9f9f9;
 }
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+
+@media (max-width: 768px) {
+
+    .bothformscontainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 10px;
+    }
+
+    .order-form,
+    .enquiry-form {
+        width: 100%;
+        max-width: 500px;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    table {
+        width: 100% !important;
+    }
+
+    table[border="1"] {
+        table-layout: fixed;
+    }
+
+    table[border="1"] td,
+    table[border="1"] th {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+}
